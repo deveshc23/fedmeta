@@ -1,0 +1,11 @@
+algo: fedmeta_maml
+meta_epochs: 1
+adapt_epochs: 1
+
+femnist:
+  alpha: 0.001
+  beta: 0.001
+
+shakespeare:
+  alpha: 0.1
+  beta: 0.01
